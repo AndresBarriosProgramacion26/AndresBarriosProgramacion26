@@ -19,6 +19,12 @@ Estudio **Ingeniería de Sistemas en la UNAD**, en modalidad virtual desde Colom
 - **[Software FJ](https://github.com/AndresBarriosProgramacion26/SOFTWARE_FJ)** · Proyecto académico de gestión de clientes, servicios y reservas. Usa programación orientada a objetos, validación de entradas y manejo de excepciones.
 - **[Cierre operativo](https://github.com/AndresBarriosProgramacion26/cierre-operativo-demo)** · Demo en Excel con datos ficticios. Consolida dos archivos, separa duplicados y deja un registro de las filas que necesitan revisión. [Ver el archivo de ejemplo](https://github.com/AndresBarriosProgramacion26/cierre-operativo-demo/blob/main/ejemplo-cierre.xlsx).
 
+## Aportes aceptados en código abierto
+
+- **[PackReady #45](https://github.com/Foxy9795/packready/pull/45)** · Botón para limpiar la búsqueda con teclado sin perder el filtro ni el orden.
+- **[Conformal Gate #17](https://github.com/aniketatgithub/conformal-gate/pull/17)** · Opciones para repetir y comparar una simulación desde la terminal. Integrado en `v0.12.0`.
+- **[ShardEval #15](https://github.com/aniketatgithub/shardeval/pull/15)** · `--version` muestra la versión instalada sin ejecutar una evaluación. Integrado en `v0.10.0`.
+
 ## En qué estoy trabajando
 
 - **Automatización:** pasar de archivos dispersos a resultados que se puedan verificar.
