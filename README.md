@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hola, soy Andrés 👋
 
-<!--
-**AndresBarriosProgramacion26/AndresBarriosProgramacion26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Estudiante de Ingeniería de Sistemas · UNAD virtual · Colombia**
 
-Here are some ideas to get you started:
+Estoy aprendiendo desarrollo de software con Python. Me interesan la automatización de datos, las pruebas y escribir documentación que permita a otra persona probar y entender un proyecto.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyectos
+
+| Proyecto | Qué puedes ver |
+| --- | --- |
+| [Software FJ](https://github.com/AndresBarriosProgramacion26/SOFTWARE_FJ) | Aplicación académica en Python para gestionar clientes, servicios y reservas. Practica programación orientada a objetos, validación de datos y manejo de excepciones. |
+| [Cierre operativo · demo](https://github.com/AndresBarriosProgramacion26/cierre-operativo-demo) | Caso con datos ficticios: reúne dos archivos de ventas y gastos, identifica duplicados y filas inválidas, y concilia los totales en Excel. |
+
+## En qué me enfoco
+
+- **Python y Git:** proyectos pequeños que se puedan ejecutar y revisar.
+- **Calidad de software:** casos de prueba, validación de entradas y resultados reproducibles.
+- **Software libre:** me interesa aportar en documentación y pruebas.
