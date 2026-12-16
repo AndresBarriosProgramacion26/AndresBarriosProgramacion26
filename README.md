@@ -1,18 +1,29 @@
-# Hola, soy Andrés 👋
+<p align="center">
+  <img src="./portada.svg" alt="Andrés, estudiante de Ingeniería de Sistemas en la UNAD, Colombia" width="100%">
+</p>
 
-**Estudiante de Ingeniería de Sistemas · UNAD virtual · Colombia**
+<p align="center">
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-2A5B91?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"></a>
+  <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-344466?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git"></a>
+  <a href="https://www.unad.edu.co/"><img src="https://img.shields.io/badge/UNAD-Ingenier%C3%ADa%20de%20Sistemas-225D58?style=for-the-badge" alt="UNAD: Ingeniería de Sistemas"></a>
+</p>
 
-Estoy aprendiendo desarrollo de software con Python. Me interesan la automatización de datos, las pruebas y escribir documentación que permita a otra persona probar y entender un proyecto.
+## Hola, soy Andrés 👋
 
-## Proyectos
+Estudio **Ingeniería de Sistemas en la UNAD**, en modalidad virtual desde Colombia. Estoy construyendo proyectos en Python para automatizar tareas y aprender a probar y documentar software de forma reproducible.
 
-| Proyecto | Qué puedes ver |
-| --- | --- |
-| [Software FJ](https://github.com/AndresBarriosProgramacion26/SOFTWARE_FJ) | Aplicación académica en Python para gestionar clientes, servicios y reservas. Practica programación orientada a objetos, validación de datos y manejo de excepciones. |
-| [Cierre operativo · demo](https://github.com/AndresBarriosProgramacion26/cierre-operativo-demo) | Caso con datos ficticios: reúne dos archivos de ventas y gastos, identifica duplicados y filas inválidas, y concilia los totales en Excel. |
+## Proyectos destacados
 
-## En qué me enfoco
+![Software FJ y Cierre operativo](./proyectos.svg)
 
-- **Python y Git:** proyectos pequeños que se puedan ejecutar y revisar.
-- **Calidad de software:** casos de prueba, validación de entradas y resultados reproducibles.
-- **Software libre:** me interesa aportar en documentación y pruebas.
+- **[Software FJ](https://github.com/AndresBarriosProgramacion26/SOFTWARE_FJ)** · Proyecto académico de gestión de clientes, servicios y reservas. Usa programación orientada a objetos, validación de entradas y manejo de excepciones.
+- **[Cierre operativo](https://github.com/AndresBarriosProgramacion26/cierre-operativo-demo)** · Demo en Excel con datos ficticios. Consolida dos archivos, separa duplicados y deja un registro de las filas que necesitan revisión. [Ver el archivo de ejemplo](https://github.com/AndresBarriosProgramacion26/cierre-operativo-demo/blob/main/ejemplo-cierre.xlsx).
+
+## En qué estoy trabajando
+
+- **Automatización:** pasar de archivos dispersos a resultados que se puedan verificar.
+- **Pruebas y documentación:** cubrir casos límite y explicar cómo reproducir el resultado.
+- **Código abierto:** estoy dando mis primeros pasos en [Python en Español](https://github.com/python/python-docs-es/issues/3783#issuecomment-7757483614). La solicitud para participar sigue pendiente de asignación.
+
+[Ver mis repositorios →](https://github.com/AndresBarriosProgramacion26?tab=repositories)
+

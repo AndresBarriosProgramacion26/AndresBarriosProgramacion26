@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Andrés | Ingeniería de Sistemas</title><desc id="desc">Identidad gráfica del portafolio de Andrés. Python, automatización y calidad de software.</desc>
+<defs>
+ <linearGradient id="base"><stop stop-color="#101b3a"/><stop offset="1" stop-color="#172b52"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#a5b8dc" stroke-opacity=".14"/></pattern>
+</defs>
+<rect width="1200" height="340" rx="34" fill="url(#base)"/>
+<rect width="1200" height="340" rx="34" fill="url(#grid)"/>
+<path d="M61 61H120" stroke="#5ee5d1" stroke-width="6" stroke-linecap="round"/>
+<text x="143" y="67" fill="#a6c1f0" font-family="monospace" font-size="24" font-weight="700" letter-spacing="2">PORTAFOLIO DE DESARROLLO</text>
+<text x="58" y="164" fill="#f2f6ff" font-family="Arial, sans-serif" font-size="94" font-weight="700">Andrés</text>
+<text x="63" y="223" fill="#c9dbfc" font-family="Arial, sans-serif" font-size="37" font-weight="600">Ingeniería de Sistemas</text>
+<text x="65" y="283" fill="#81eedc" font-family="monospace" font-size="28" font-weight="700">UNAD VIRTUAL · COLOMBIA</text>
+<path d="M1100 68H1140V108M840 273H800V233" fill="none" stroke="#90abe1" stroke-width="3" stroke-opacity=".55"/>
+<g transform="translate(848 94)" fill="none" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+<path d="m42 33-34 38 34 38m123-76 34 38-34 38" stroke="#5ee5d1"/><path d="m122 15-40 113" stroke="#96b7ff"/>
+</g><circle cx="1066" cy="267" r="6" fill="#5ee5d1"/><circle cx="1096" cy="267" r="6" fill="#96b7ff"/><circle cx="1126" cy="267" r="6" fill="#647cae"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="244" viewBox="0 0 1200 244" role="img" aria-labelledby="t"><title id="t">Software FJ y Cierre operativo</title>
+<rect x="2" y="2" width="584" height="240" rx="26" fill="#14233f" stroke="#365280" stroke-width="3"/>
+<rect x="614" y="2" width="584" height="240" rx="26" fill="#102e38" stroke="#2c605e" stroke-width="3"/>
+<g font-family="monospace" font-size="23" font-weight="700" letter-spacing="2"><text x="40" y="60" fill="#9dbaff">01 / PROYECTO ACADÉMICO</text><text x="652" y="60" fill="#81eedc">02 / DEMO CON DATOS FICTICIOS</text></g>
+<g font-family="Arial,sans-serif" font-size="46" font-weight="700" fill="#f2f6ff"><text x="40" y="133">Software FJ</text><text x="652" y="133">Cierre operativo</text></g>
+<g font-family="Arial,sans-serif" font-size="25" fill="#c9dbfc"><text x="42" y="184">Python · clientes, servicios y reservas</text><text x="654" y="184">Excel · totales, duplicados y evidencias</text></g>
+</svg>
