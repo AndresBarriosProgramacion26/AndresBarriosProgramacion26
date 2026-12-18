@@ -10,26 +10,29 @@
 
 ## Hola, soy Andrés 👋
 
-Estudio **Ingeniería de Sistemas en la UNAD**, en modalidad virtual desde Colombia. Estoy construyendo proyectos en Python para automatizar tareas y aprender a probar y documentar software de forma reproducible.
+Estudio **Ingeniería de Sistemas en la UNAD**, en modalidad virtual desde Colombia. Construyo herramientas locales en Python y JavaScript para automatizar tareas, revisar datos y probar software de forma reproducible.
 
-## Proyectos destacados
+## Proyecto insignia: Super Dot
 
-![Software FJ y Cierre operativo](./proyectos.svg)
+**[Super Dot](https://github.com/AndresBarriosProgramacion26/super-dot)** es un asistente personal de código abierto en español. El prototipo local ya permite conversar, organizar pendientes y programar recordatorios. La versión de escritorio para **Windows y Linux está en desarrollo**.
 
-- **[Software FJ](https://github.com/AndresBarriosProgramacion26/SOFTWARE_FJ)** · Proyecto académico de gestión de clientes, servicios y reservas. Usa programación orientada a objetos, validación de entradas y manejo de excepciones.
-- **[Cierre operativo](https://github.com/AndresBarriosProgramacion26/cierre-operativo-demo)** · Demo en Excel con datos ficticios. Consolida dos archivos, separa duplicados y deja un registro de las filas que necesitan revisión. [Ver el archivo de ejemplo](https://github.com/AndresBarriosProgramacion26/cierre-operativo-demo/blob/main/ejemplo-cierre.xlsx).
+[Explorar el código](https://github.com/AndresBarriosProgramacion26/super-dot) · [Consultar la hoja de ruta](https://github.com/AndresBarriosProgramacion26/super-dot/blob/main/ROADMAP.md)
 
-## Aportes aceptados en código abierto
+## Portafolio
 
-- **[PackReady #45](https://github.com/Foxy9795/packready/pull/45)** · Botón para limpiar la búsqueda con teclado sin perder el filtro ni el orden.
-- **[Conformal Gate #17](https://github.com/aniketatgithub/conformal-gate/pull/17)** · Opciones para repetir y comparar una simulación desde la terminal. Integrado en `v0.12.0`.
-- **[ShardEval #15](https://github.com/aniketatgithub/shardeval/pull/15)** · `--version` muestra la versión instalada sin ejecutar una evaluación. Integrado en `v0.10.0`.
+- **[Pulso QA](https://github.com/AndresBarriosProgramacion26/pulso-qa)** · Compara reportes JUnit XML y distingue fallos nuevos, resueltos y persistentes sin enviar los archivos a un servidor.
+- **[Datos a Punto](https://github.com/AndresBarriosProgramacion26/datos-a-punto)** · Revisa archivos CSV y exporta discrepancias de formato sin incluir los valores del archivo.
+- **[Cuadra Caja](https://github.com/AndresBarriosProgramacion26/cuadra-caja)** · Concilia movimientos de caja y banco en COP y permite revisar las diferencias.
+- **[Ruta de Semestre](https://github.com/AndresBarriosProgramacion26/ruta-de-semestre)** · Organiza entregas y planifica la carga por curso y semana.
+- **[Estante Vivo](https://github.com/AndresBarriosProgramacion26/estante-vivo)** · Lleva inventario, movimientos y alertas de reposición.
+- **[Software FJ](https://github.com/AndresBarriosProgramacion26/SOFTWARE_FJ)** · Proyecto académico de gestión de clientes, servicios y reservas con Python.
+- **[Cierre operativo](https://github.com/AndresBarriosProgramacion26/cierre-operativo-demo)** · Demo de consolidación y revisión de duplicados en Excel con datos ficticios.
 
-## En qué estoy trabajando
+## Colaboración en código abierto
 
-- **Automatización:** pasar de archivos dispersos a resultados que se puedan verificar.
-- **Pruebas y documentación:** cubrir casos límite y explicar cómo reproducir el resultado.
-- **Código abierto:** estoy dando mis primeros pasos en [Python en Español](https://github.com/python/python-docs-es/issues/3783#issuecomment-7757483614). La solicitud para participar sigue pendiente de asignación.
+- **[COPC Go](https://github.com/solomonsealed/copc-go)** · Colaborador del repositorio. Se integraron la [guía de contribución (#22)](https://github.com/solomonsealed/copc-go/pull/22) y un [ejemplo ejecutable sin red (#23)](https://github.com/solomonsealed/copc-go/pull/23).
+- **[PackReady #45](https://github.com/Foxy9795/packready/pull/45)** · Control de teclado para limpiar la búsqueda sin perder el filtro ni el orden.
+- **[Conformal Gate #17](https://github.com/aniketatgithub/conformal-gate/pull/17)** · Opciones para repetir y comparar una simulación desde la terminal. Integrado en v0.12.0.
+- **[ShardEval #15](https://github.com/aniketatgithub/shardeval/pull/15)** · La opción de versión ya no ejecuta una evaluación. Integrado en v0.10.0.
 
 [Ver mis repositorios →](https://github.com/AndresBarriosProgramacion26?tab=repositories)
-
